@@ -215,8 +215,10 @@ small {
   grid-column: 1/-1;
 }
 #haWidget {
+  width: 95%;
   grid-column: 1/-1;
   display: none;
+  min-height: 700px;
 }
 .merci {
   position: absolute;
