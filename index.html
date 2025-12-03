@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Seaside Running</title>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div class="hidden title">
+        <h1 id="Welcome">Bienvenue</h1>
+        <h2 id=" WelcomeTxt">
+          Vous êtes sur le formulaire de l'association Seaside Running
+        </h2>
+      </div>
+      <div class="description">
+        <h3>🎉 Bienvenue sur le formulaire d’adhésion à SeaSide Run !</h3>
+        <p>
+          Tu veux rejoindre une bande de coureurs motivés, dynamiques et
+          passionnés ? Tu es au bon endroit ! Que tu sois débutant ou confirmé,
+          l’esprit de Sea Side Run, c’est le plaisir de courir ensemble, sans se
+          prendre la tête. <br />
+          Remplis ce formulaire pour faire ta demande d’adhésion, et rejoins
+          l’aventure ! <br /><br />
+
+          <strong>
+            remplissant ce formulaire, vous effectuez une demande d'adhésion à
+            l'association Sea Side Run </strong
+          ><br />
+          Votre inscription sera prise en compte une fois le formulaire complété
+          et la cotisation réglée. Nous vous contacterons rapidement pour
+          finaliser votre adhésion et vous accueillir parmi nous !
+        </p>
+        <button class="next">Suivant</button>
+      </div>
+      <form class="form">
+        <div class="formContainer" id="formInfo">
+          <label class="labelContainer" id="familyName"
+            ><input class="label" type="text" placeholder="Nom" required
+          /></label>
+          <label class="labelContainer" id="name"
+            ><input class="label" type="text" placeholder="Prenom" required
+          /></label>
+          <label class="labelContainer"
+            >Date de naissance<input
+              class="label"
+              type="date"
+              id="dateOfBirth"
+              required
+          /></label>
+          <label class="labelContainer"
+            >Genre
+            <select class="label" id="Sexe" required>
+              <option value="male">Homme</option>
+              <option value="female">Femme</option>
+              <option value="other">Autre</option>
+            </select>
+          </label>
+        </div>
+        <div class="formContainer" id="formContact">
+          <label class="labelContainer" id="Adresse">
+            <input type="text" class="label" placeholder="Adresse" required />
+          </label>
+          <label class="labelContainer" id="city">
+            <input type="text" class="label" placeholder="Ville" required />
+          </label>
+          <label class="labelContainer" id="codepostale">
+            <input
+              type="text"
+              class="label"
+              placeholder="Code postale"
+              required
+            />
+          </label>
+          <label class="labelContainer" id="phone">
+            <input
+              type="tel"
+              class="label"
+              id="tel"
+              placeholder="N° Téléphone"
+              required
+            />
+          </label>
+          <label class="labelContainer" id="mail">
+            <input
+              type="email"
+              class="label"
+              id="mail"
+              placeholder="Adresse mail"
+              required
+            />
+          </label>
+        </div>
+        <div class="formContainer" id="formRulesimg">
+          <p id="rulesimg">
+            Droit à l’image J’autorise l’association Sea Side Run à utiliser,
+            sans contrepartie, les photos et vidéos prises lors des événements,
+            entraînements ou manifestations, sur ses supports de communication
+            (site internet, réseaux sociaux, affiches, etc.).
+          </p>
+          <label class="labelContainer" id="autorise">
+            <input type="radio" value="autorise" name="rulesimg" required />
+            j'autorise
+          </label>
+          <label class="labelContainer" id="notAutorise">
+            <input
+              type="radio"
+              value="notAutorise"
+              name="rulesimg"
+              required
+            />Je n'autorise pas
+          </label>
+        </div>
+        <div class="formContainer" id="formCertificat">
+          <p id="certificatTitle">
+            Merci de fermi votre certificat médical ou PPS
+          </p>
+          <p id="pps">
+            Si vous n'avez pas encore votre PPS rendez vous sur le lien
+            ci-dessous ! <br /><br />
+            <a
+              href="https://pps.athle.fr/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Telécharger le PPS</a
+            >
+          </p>
+          <label class="labelContainer" id="certificat">
+            <input
+              class="label"
+              type="file"
+              name="certificat"
+              id="certificat"
+              accept=".pdf, .jpg, .jpeg, .png"
+              required
+            />
+          </label>
+        </div>
+        <div class="formContainer" id="formReglement">
+          <iframe
+            class="label"
+            id="reglement"
+            src="./ASSETS/DOCUMENT/REGLEMENT.pdf"
+            frameborder="1"
+            width="100%"
+            height="500px"
+          >
+          </iframe>
+
+          <label class="labelContainer" id="readAndAccept"
+            >Lu et Accepté
+            <input type="checkbox" name="lu et accepté" required />
+          </label>
+        </div>
+        <div class="formContainer" id="formResp">
+          <p id="resp">
+            Décharge de responsabilité Je reconnais participer aux activités de
+            l’association Sea Side Run en toute connaissance de cause. Je
+            déclare être apte physiquement à la pratique de la course à pied.
+            <br />
+            <br />
+            Je dégage l’association, ses dirigeants et encadrants bénévoles de
+            toute responsabilité en cas d’accident corporel, blessure ou
+            incident survenant pendant une activité ou un déplacement lié à
+            l’association. <br />
+            <br />
+            Je comprends que la participation est à mes risques et périls, et
+            qu’une assurance personnelle est recommandée.
+          </p>
+          <label class="labelContainer" id="autorise">
+            <input
+              type="radio"
+              value="autorise"
+              name="resp"
+              required
+            />J'accepte
+          </label>
+          <label class="labelContainer" id="notAutorise">
+            <input
+              type="radio"
+              value="notAutorise"
+              name="resp"
+              required
+            />J'accepte pas
+          </label>
+        </div>
+        <div class="formContainer" id="formPay">
+          <h3 id="payTitle">La cotisation saison 2025/2026</h3>
+          <div id="price">
+            <h4>prix</h4>
+            <p>30€</p>
+          </div>
+          <select class="label" name="pay" id="pay" required>
+            <option value="disable" disabled selected>Moyen de paiement</option>
+            <option value="payOnline">Paiement en ligne</option>
+            <option value="payOnReel">Paiement en Espéce</option>
+          </select>
+          <iframe
+            id="haWidget"
+            allowtransparency="true"
+            src="https://www.helloasso.com/associations/seaside-running/paiements/cotisation/widget-bouton"
+            style="width: 100%; height: 70px; border: none"
+            onload="window.addEventListener( 'message', function(e) { const dataHeight = e.data.height; const haWidgetElement = document.getElementById('haWidget'); haWidgetElement.height = dataHeight + 'px'; } )"
+          ></iframe>
+        </div>
+        <div class="formContainer" id="formsubmit">
+          <input
+            class="label"
+            type="submit"
+            id="buttonsubmit"
+            value="Envoyer le formulaire"
+          />
+          <small
+            >Controlez que toutes les informations sont corrects avant d'envoyer
+            le formulaire</small
+          >
+        </div>
+      </form>
+      <p
+        id="msgConfirm"
+        style="
+          display: none;
+          color: orange;
+          font-size: 2rem;
+          text-align: center;
+        "
+      >
+        ✔ Merci pour ton inscription ! Un email de confirmation vient de t’être
+        envoyé.
+      </p>
+    </main>
+    <footer></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
