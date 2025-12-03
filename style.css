@@ -219,6 +219,8 @@ small {
   display: none;
 }
 .merci {
+  position: absolute;
+  bottom: 100px;
 }
 @media screen and (max-width: 768px) {
   h1 {
